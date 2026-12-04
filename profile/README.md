@@ -1,8 +1,8 @@
 # Voice Production Laboratory (VPLab)
 
 [![Website](https://img.shields.io/badge/Website-VPLab-green)](https://vplab.usm.cl/)
-[![Institution](https://img.shields.io/badge/Institution-UTFSM-blue)](https://www.usm.cl/)
-[![Research Center](https://img.shields.io/badge/Research%20Center-AC3E-orange)](https://ac3e.usm.cl/)
+[![Institution](https://img.shields.io/badge/Institution-UTFSM-004B85)](https://www.usm.cl/)
+[![Research Center](https://img.shields.io/badge/Research%20Center-AC3E-E88032)](https://ac3e.usm.cl/)
 
 The Voice Production Laboratory (VPLab) is part of the Advanced Center for Electrical and Electronic Engineering (AC3E) at Universidad Técnica Federico Santa María (UTFSM), Valparaíso, Chile, led by Prof. Matías Zañartu, Ph.D.
 
