@@ -1,6 +1,6 @@
 # Voice Production Laboratory (VPLab)
 
-[![Website](https://img.shields.io/badge/Website-green-VPLab-green)](https://vplab.usm.cl/)
+[![Website](https://img.shields.io/badge/Website-VPLab-green)](https://vplab.usm.cl/)
 [![Institution](https://img.shields.io/badge/Institution-UTFSM-blue)](https://www.usm.cl/)
 [![Research Center](https://img.shields.io/badge/Research%20Center-AC3E-orange)](https://ac3e.usm.cl/)
 
