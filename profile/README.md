@@ -12,16 +12,17 @@ This GitHub organization brings together research software, computational models
 
 ## Research Areas
 
-- Voice production modeling and vocal fold biomechanics
-- Voice and speech motor control
-- Voice acoustics and aerodynamics
-- Ambulatory voice monitoring
-- Laryngeal high-speed video processing and analysis
-- Neuromuscular and neural control of phonation
+- Voice production modeling
+- Laryngeal Electromyography (EMG)
+- Voice Acoustics and Aerodynamics
+- Laryngeal High-Speed Videoendoscopy
+- Ambulatory Voice Monitoring
+- Sensorimotor Control of Phonation
+- Neural Control of Voice (EEG)
 
 ## Research Software
 
-### Voice Production Modeling and Vocal Fold Biomechanics
+### Voice Production Modeling
 
 | Repository | Description |
 | --- | --- |
@@ -29,7 +30,7 @@ This GitHub organization brings together research software, computational models
 | [aTBCM](https://github.com/VPLab-USM/aTBCM-code-and-example) | Asymmetric Triangular Body-Cover Model of the vocal folds. |
 | [ML Regressors for Laryngeal Biomechanical Control](https://github.com/VPLab-USM/ML-Regressors-for-Laryngeal-Biomechanical-Control) | Machine learning regression methods for laryngeal biomechanical control. |
 
-### Voice and Speech Motor Control
+### Sensorimotor Control of Phonation
 
 | Repository | Description |
 | --- | --- |
