@@ -54,9 +54,9 @@ For more information about our research, publications, and team, please visit th
 ## Contact
 
 **Voice Production Laboratory (VPLab)**  
-Principal Investigator: Prof. Matías Zañartu, Ph.D.  
+Director: Prof. Matías Zañartu, Ph.D.  
 Advanced Center for Electrical and Electronic Engineering (AC3E)  
-Universidad Técnica Federico Santa María (UTFSM)  
+Universidad Técnica Federico Santa María (USM)  
 Valparaíso, Chile
 
 Website: https://vplab.usm.cl/  
