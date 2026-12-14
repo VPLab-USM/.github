@@ -13,12 +13,12 @@ This GitHub organization brings together research software, computational models
 ## Research Areas
 
 - Voice production modeling
-- Laryngeal Electromyography (EMG)
+- Laryngeal Electromyography 
 - Voice Acoustics and Aerodynamics
 - Laryngeal High-Speed Videoendoscopy
 - Ambulatory Voice Monitoring
 - Sensorimotor Control of Phonation
-- Neural Control of Voice (EEG)
+- Neural Control of Voice
 
 ## Research Software
 
